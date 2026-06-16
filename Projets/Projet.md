@@ -291,7 +291,7 @@ La decision technologique est validee: **Hybride RFID-UWB retenu**.
 
 Le planning detaille d'execution en 4 periodes est documente dans:
 
-- Planning operationnel 4 periodes.md
+- [Planning operationnel 4 periodes.md](Planning operationnel 4 periodes.md)
 
 Ce planning couvre la conduite des sous-projets de deploiement de l'architecture hybride et des lots transverses (data, vehicule, telemetrie, affichage), avec integration obligatoire de la fonction stand dans le suivi et la telemetrie.
 
@@ -299,13 +299,13 @@ Ce planning couvre la conduite des sous-projets de deploiement de l'architecture
 
 Les fiches detaillees des sous-projets sont documentees dans:
 
-- Sous-projet Hybride RFID-UWB.md
-- Sous-projet Data Logiciel.md
-- Sous-projet Vehicule equipe pilote.md
-- Sous-projet Telemetrie vehicules.md
-- Sous-projet Affichage course.md
-- Portefeuille sous-projets Championnat.md
+- [Sous-projet Hybride RFID-UWB.md](Sous-projet Hybride RFID-UWB.md)
+- [Sous-projet Data Logiciel.md](Sous-projet Data Logiciel.md)
+- [Sous-projet Vehicule equipe pilote.md](Sous-projet Vehicule equipe pilote.md)
+- [Sous-projet Telemetrie vehicules.md](Sous-projet Telemetrie vehicules.md)
+- [Sous-projet Affichage course.md](Sous-projet Affichage course.md)
+- [Portefeuille sous-projets Championnat.md](Portefeuille sous-projets Championnat.md)
 
 Contrainte transverse:
 
-- Contrainte transverse - Fonction stand circuit.md
+- [Contrainte transverse - Fonction stand circuit.md](Contrainte transverse - Fonction stand circuit.md)
