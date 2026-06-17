@@ -291,7 +291,7 @@ La decision technologique est validee: **Hybride RFID-UWB retenu**.
 
 Le planning detaille d'execution en 4 periodes est documente dans:
 
-- [Planning operationnel 4 periodes.md](Planning operationnel 4 periodes.md)
+- [Planning operationnel 4 periodes.md](Planning%20operationnel%204%20periodes.md)
 
 Ce planning couvre la conduite des sous-projets de deploiement de l'architecture hybride et des lots transverses (data, vehicule, telemetrie, affichage), avec integration obligatoire de la fonction stand dans le suivi et la telemetrie.
 
